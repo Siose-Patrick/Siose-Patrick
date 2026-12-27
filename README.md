@@ -1,27 +1,15 @@
 ## Well hello there 👽
 
-Hi, I'm ##Patrick. I am studying Three.js and Shaders
+Hi, I'm __Patrick__. I am studying Three.js and Shaders
 
 Here's what I'm currently working on:
 - [Portfolio](https://art-gallery-carousel.vercel.app)
 
-What I'd like to get into:
-##- 3D Scripting
-##- Create Blender Addons
-##- Procedural Generation
-##- Somehow create a new rendering algorithm!?
+What I'd like to get into:  
+__- 3D Scripting__  
+__- Create Blender Addons__  
+__- Procedural Generation__  
+__- Somehow create a new rendering algorithm!?😶😶__  
 
-<!--
-**Siose-Patrick/Siose-Patrick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**P.S.** I do not consent looking into this file's version history.
